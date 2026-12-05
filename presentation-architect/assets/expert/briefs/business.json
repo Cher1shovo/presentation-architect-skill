@@ -1,0 +1,15 @@
+{
+  "title":"Costco FY2025 年度经营复盘",
+  "brief":{"kind":"business","goal":"根据已发布财报分辨规模增长与盈利表现","audience":"零售经营团队的年度例会（公开资料复盘样例）","setting":"宽屏中文汇报与会后阅读","minutes":5,"constraints":"同行政年度口径比较，美元单位清晰；不作预测或投资建议"},
+  "sources":{"costco":{"title":"Costco Wholesale Corporation · Fiscal Year 2025 Operating Results","url":"https://investor.costco.com/news/news-details/2025/Costco-Wholesale-Corporation-Reports-Fourth-Quarter-and-Fiscal-Year-2025-Operating-Results/"}},
+  "decisions":[
+    {"question":"如何同时呈现三项不同量纲？","choice":"营收用原生对比柱图，费用收入与利润用同比指标","why":"维持同口径的可比性，并保留原始金额","tradeoff":"并列一张原始金额图会把较小金额压成极细条","confidence":"high","verification":"重新计算同比与利润率；复核单位和年度标签","issue":{"material":true,"alternatives":2}},
+    {"question":"是否加入原生动画？","choice":"全篇使用普通切换","why":"汇报与会后阅读共享同一个信息状态，标题与证据可随时扫描","tradeoff":"发布会式揭幕增加了节奏变化，但会打断数据读取","confidence":"high","verification":"检查每页从进入时起即可读，不含额外时间轴"}
+  ],
+  "pages":[
+    {"id":"report","layout":"cover","role":"经营概览","title":"Costco\nFY2025 经营复盘","takeaway":"先看规模和盈利的同步变化","rationale":"用森林绿与奶油色做可阅读的经营报告视觉","tag":"OPERATING REVIEW  /  PUBLIC FILINGS","subtitle":"规模扩张与经营利润变化","sources":["costco"]},
+    {"id":"revenue","layout":"business","role":"核心数据","title":"总收入同比增长 8.2%","takeaway":"FY2025 总收入为 2752.35 亿美元","rationale":"采用零起点的原生同比柱图，单位保留为十亿美元","subtitle":"连续两个 52 周财年 · 十亿美元","sources":["costco"]},
+    {"id":"drivers","layout":"metrics","role":"拆解","title":"利润增长快于营收","takeaway":"公开报表显示营业利润同比约 +11.8%，利润率上移约 0.12 个百分点","rationale":"把同比与百分点分开呈现，避免混淆单位","subtitle":"FY2025 相比 FY2024 · 依披露金额计算","metrics":[["+10.3%","会员费收入同比"],["+11.8%","营业利润同比"],["+0.12","营业利润率变化（百分点）"]],"sources":["costco"]},
+    {"id":"watch","layout":"summary","role":"复盘议题","title":"下一轮复盘看什么","takeaway":"跟踪增长与盈利，但保留公开报表的归因边界","rationale":"以可执行关注点收束，未证实的驱动因素留给进一步分析","subtitle":"关注项是汇报建议。公开结果支持变化描述。","items":[["销售规模与会员费的变化","按报告口径跟踪两项收入的增长和构成。"],["营业利润率的持续性","与同口径基线比较，保留季度和年度差异。"],["同店与新增门店贡献","补充分区域、同店及新店信息后再讨论增长归因。"]],"sources":["costco"]}
+  ]
+}

@@ -1,0 +1,39 @@
+{
+  "id": "launch-motion",
+  "motionResearch": true,
+  "confirmation": "required",
+  "target": {
+    "kind": "transition",
+    "from": "detect",
+    "to": "alert"
+  },
+  "question": "从路侧发现到车端告警，你希望观众跟着行人一直推进，还是用一层层揭幕来强调视角改变？",
+  "verification": "对照正常速度的起势、转场中段和落点；检查行人能否一直追踪、先看到警示语后看到标题，连放上一页和下一页。",
+  "recommended": "A",
+  "options": [
+    {
+      "id": "A",
+      "label": "追踪镜头",
+      "webEffect": "tracking",
+      "why": "画框路径可以看见，行人留在同一个连续画面中。",
+      "changes": {
+        "kind": "morph",
+        "durationMs": 1550,
+        "titleDelayMs": 240,
+        "titleFadeMs": 220
+      }
+    },
+    {
+      "id": "B",
+      "label": "三段揭幕",
+      "webEffect": "lanes",
+      "why": "带有行人的中段优先出现，另外两条带把遮挡和揭晓组织成一次明显的视点切换。",
+      "changes": {
+        "kind": "fade",
+        "durationMs": 1550,
+        "titleDelayMs": 240,
+        "titleFadeMs": 220
+      }
+    }
+  ]
+}

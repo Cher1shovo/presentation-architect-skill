@@ -1,0 +1,32 @@
+{
+  "id": "launch-turn",
+  "confirmation": "required",
+  "target": {
+    "kind": "transition",
+    "from": "detect",
+    "to": "alert"
+  },
+  "question": "第 3 到 4 页，是让观众跟着行人推进，还是用一次淡入揭晓车端告警？",
+  "verification": "从第 2 页连播到第 5 页。检查行人标记能否追踪、标题出现时机和警示语是否有足够的阅读时间。",
+  "recommended": "A",
+  "options": [
+    {
+      "id": "A",
+      "label": "镜头推进",
+      "why": "图框扩展到全屏时，观众可以一路追踪斑马线上的同一个行人。",
+      "changes": {
+        "kind": "morph",
+        "durationMs": 1150
+      }
+    },
+    {
+      "id": "B",
+      "label": "淡入揭晓",
+      "why": "整体淡入可强调两页是两个阶段，减弱连续移动带来的注意力负担。",
+      "changes": {
+        "kind": "fade",
+        "durationMs": 720
+      }
+    }
+  ]
+}

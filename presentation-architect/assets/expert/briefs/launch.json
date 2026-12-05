@@ -1,0 +1,16 @@
+{
+  "title":"盲区消失之前",
+  "brief":{"kind":"launch","goal":"用一个遮挡路口说明为什么车路协同值得验证","audience":"产品发布会观众与交通合作方","setting":"现场宽屏中文放映","minutes":4,"constraints":"概念演示，不暗示已实地部署；保持可编辑"},
+  "sources":{"dot":{"title":"USDOT · National V2X Deployment Plan","url":"https://www.its.dot.gov/research_areas/emerging_tech/pdf/Accelerate_V2X_Deployment_final.pdf"}},
+  "decisions":[
+    {"question":"用什么建立情境？","choice":"俯视插画开场，纸面示意分解遮挡，再回到实景","why":"观众先建立位置记忆，随后看清送货车改变了什么","tradeoff":"文字解释更省制作成本，但较难看出空间关系","confidence":"medium","verification":"检查相邻页面能否对应同一风险与同一人物","issue":{"material":true,"alternatives":2}},
+    {"question":"关键翻页是否能原生播放？","choice":"从图框推进到全屏，标记跟随横穿者","why":"尺度变化把空间中的小目标变成发布会重点","tradeoff":"遮罩揭幕更像换章，无法持续跟踪同一锚点","confidence":"medium","verification":"实际放映时捕获图片中间宽度与标记位置","issue":{"testable":true}}
+  ],
+  "pages":[
+    {"id":"open","layout":"cover","role":"开场","title":"盲区\n消失之前","takeaway":"比驾驶员更早看到遮挡后的风险","rationale":"用短标题和夜路大图建立这一场发布会的视觉气质","tag":"AI–V2X  /  ROAD STUDY","subtitle":"车路协同的第一瞬间","sources":["dot"]},
+    {"id":"blocked","layout":"diagram","role":"建立问题","title":"一辆送货车，\n挡住一个人。","takeaway":"遮挡的范围取决于观察位置","rationale":"用带标注的平面图展示送货车如何遮断视线","subtitle":"在这个概念场景里，驾驶员与横穿者之间的视线被遮住。","sources":["dot"]},
+    {"id":"detect","layout":"photo","role":"识别","title":"路口\n先看见。","takeaway":"路侧设备提供另一个观察角度","rationale":"图片保持为右侧画框，将注意力移到被框出的横穿者","marker":"pedestrian","subtitle":"路侧设备发现横穿者，把风险位置传给接近车辆。","sources":["dot"]},
+    {"id":"alert","layout":"photo","role":"揭晓","title":"让风险\n先抵达。","takeaway":"车辆根据接收的风险信息决定是否提醒","rationale":"将同一地点推为全屏，突出车端提示的落点","marker":"pedestrian","full":true,"subtitle":"前方可能有行人横穿，请减速。","sources":["dot"],"motion":{"kind":"morph","reason":"保持同一行人锚点，并用尺度变化标出视觉高潮","fallback":"fade"}},
+    {"id":"pilot","layout":"summary","role":"落地","title":"试点验证三个问题","takeaway":"场景效果需要在同一条件下与基线对比","rationale":"用三项可执行的验收问题收束","subtitle":"对比仅车端感知与启用 V2X，先记录基线。","items":[["提前量","告警出现后还剩多少反应时间？"],["检出与误报","真实风险有没有漏掉，提醒里有没有误报？"],["消息过期后的车端提示策略","断链或消息过期时，车辆如何恢复或抑制提醒？"]],"sources":["dot"]}
+  ]
+}

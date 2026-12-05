@@ -1,0 +1,37 @@
+{
+  "review": "visibility-motion", "from": "driver", "to": "roadside", "status": "searched",
+  "checkedOn": "2026-11-18",
+  "intent": "保持一个行人连续可追踪，比较连续换视线与由路侧设备打开画面。",
+  "queries": {
+    "visual": ["Knight Lab Juxtapose JS image comparison interactive demo", "Codrops Unreveal Effects circular clip path live demo"],
+    "code": ["NUKnightLab juxtapose JXSlider repository LICENSE", "codrops UnrevealEffects source index2 clipPath GitHub LICENSE"]
+  },
+  "sources": [
+    {
+      "id": "juxtapose", "name": "Knight Lab JuxtaposeJS",
+      "demo": "https://juxtapose.knightlab.com/", "demoStatus": "played",
+      "code": "https://github.com/NUKnightLab/juxtapose/blob/8bb72a9f15d2eeea21bb8c06f0e576a58bbf5747/build/js/juxtapose.js",
+      "revision": "8bb72a9f15d2eeea21bb8c06f0e576a58bbf5747", "license": "MPL-2.0",
+      "licenseUrl": "https://github.com/NUKnightLab/juxtapose/blob/8bb72a9f15d2eeea21bb8c06f0e576a58bbf5747/LICENSE",
+      "dependencies": "Standalone browser JavaScript and CSS.", "use": "idea",
+      "observation": "在 Edge 中运行固定提交的原始组件，用生成图拖动界线；手柄从 360 px 移到 237 px。可保持两种状态在同一个坐标系里比较。"
+    },
+    {
+      "id": "unreveal", "name": "Codrops Unreveal Effects · Demo 2",
+      "demo": "https://tympanus.net/Development/UnrevealEffects/index2.html", "demoStatus": "opened",
+      "code": "https://github.com/codrops/UnrevealEffects/blob/3459952fc60fc3c4d9fb3f6dbf9e19097659bfa8/src/js/index2.js",
+      "revision": "3459952fc60fc3c4d9fb3f6dbf9e19097659bfa8", "license": "MIT",
+      "licenseUrl": "https://github.com/codrops/UnrevealEffects/blob/3459952fc60fc3c4d9fb3f6dbf9e19097659bfa8/LICENSE",
+      "dependencies": "GSAP and imagesLoaded; original build uses Parcel.", "use": "idea",
+      "observation": "上游 Demo 2 在时间轴上扩张圆形 clip-path，把新状态从一点展开。小样把原示例的中心改为路侧设备。"
+    }
+  ],
+  "candidates": [
+    {"id": "A", "effect": "tracking", "sources": ["juxtapose"],
+      "adaptation": "锁定道路坐标，在同一张底图上推进取景，保留车辆与行人环，明暗交替揭示观察线。",
+      "native": "PowerPoint 对同名图片、主要标记和行人环做 Morph；落地标题由原生淡入触发。网页短暂角标只在预览中出现。"},
+    {"id": "B", "effect": "aperture", "sources": ["unreveal", "juxtapose"],
+      "adaptation": "以路侧设备为圆形开口，依次看到亮色视线和行人。使用同一对画面和时间参数。",
+      "native": "原生 Fade 维护画面后标题顺序。网页的圆形裁切未在 PPTX 中重建。"}
+  ]
+}

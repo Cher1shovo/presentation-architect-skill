@@ -1,0 +1,33 @@
+{
+  "id": "launch-impact",
+  "confirmation": "optional",
+  "target": {
+    "kind": "transition",
+    "from": "detect",
+    "to": "alert"
+  },
+  "question": "更有冲击力时，优先把行人和斑马线推近，还是用更快的淡入强调告警到达？",
+  "verification": "连播第 3、4 页。查看全景中的人物尺寸、标记位置和告警文字，核对概念演示的语义。",
+  "recommended": "A",
+  "options": [
+    {
+      "id": "A",
+      "label": "扩大落地尺度",
+      "why": "观众刚看清行人的位置，进一步推近能把刚掌握的空间关系转化为风险感。",
+      "changes": {
+        "kind": "morph",
+        "zoom": 1.14,
+        "durationMs": 1150
+      }
+    },
+    {
+      "id": "B",
+      "label": "快速淡入全景",
+      "why": "在时间紧张的发布节奏里，用简洁的淡入切换视角。",
+      "changes": {
+        "kind": "fade",
+        "durationMs": 650
+      }
+    }
+  ]
+}

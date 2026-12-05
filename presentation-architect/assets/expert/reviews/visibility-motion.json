@@ -1,0 +1,21 @@
+{
+  "id": "visibility-motion",
+  "motionResearch": true,
+  "confirmation": "required",
+  "target": {"kind": "transition", "from": "driver", "to": "roadside"},
+  "question": "希望观众一直跟住同一个行人，还是先看到路侧观察位置再发现行人？",
+  "verification": "播放同一对画面，比较行人、送货车和观察线的可追踪性，检查标题淡入前是否有时间发现行人。",
+  "recommended": "A",
+  "options": [
+    {
+      "id": "A", "label": "追踪镜头", "webEffect": "tracking",
+      "why": "送货车和行人的轮廓持续可见。连接线从车端转向路侧时，可以确认环里仍是同一个行人。",
+      "changes": {"kind": "morph", "durationMs": 1550, "titleDelayMs": 240, "titleFadeMs": 220}
+    },
+    {
+      "id": "B", "label": "由路侧打开视野", "webEffect": "aperture",
+      "why": "从亮起的路侧设备向外打开，再接到行人，能强调新观察位置。移动的圆边会暂时穿过原图。",
+      "changes": {"kind": "fade", "durationMs": 1550, "titleDelayMs": 240, "titleFadeMs": 220}
+    }
+  ]
+}

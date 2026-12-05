@@ -1,0 +1,21 @@
+---
+name: presentation-architect
+description: Design and build standalone HTML presentations with researched signature transitions, playable comparisons, and scoped revisions. Also build editable PowerPoint when requested.
+metadata:
+  version: "2.3.7"
+---
+
+# Presentation Architect
+
+Default to a standalone HTML presentation. Follow an explicit delivery format if the user specifies one. Give the visual concept, typography, and major slide turn priority within requirements for accuracy, legibility, and delivery.
+
+- **Understand and plan.** Name the audience, the intended change in understanding or action, and the actual viewing conditions. Map the claims to their sources and organize the narrative around what the audience needs to notice, compare, or decide. Use the [expert workflow](references/expert-workflow.md) for decision records and uncertainty.
+- **Research and design new motion.** For a new or substantially redesigned signature turn, use the [web motion formula](references/web-motion-formula.md) to name the anchor, reveal, contrast and timing. Start with the [searchable motion catalog](references/web-motion-catalog.md), then look up playable references and upstream code for the shortlisted approaches. Play a relevant example and check its exact source revision, license and dependencies. Build two treatments on the real slide pair using the [transition research workflow](references/slide-transitions.md). Record browsing limits. Small timing revisions can use the approved effect's research.
+- **Choose with evidence.** Read the brief, visual references, and prior choices. Make reversible defaults. If a consequential choice depends on the user, present a small, playable or rendered comparison and recommend one for an observable reason. Use the [design conversation guide](references/design-conversation.md) to save the choice, gate a required confirmation, resume work, and implement specific slide or transition feedback.
+- **Create the artifact.** Build the HTML show from the shared storyboard. Give the signature turn a relationship to reveal and a subject viewers can track. Select motion for the browser and deliver an offline file with assets embedded. When an editable PowerPoint is requested, use the same storyboard and choose a native treatment that serves the same intent. Start the next revision from the saved storyboard. Follow the [narrative transition guide](references/narrative-transitions.md).
+- **Observe and revise.** Play the full show at audience size. Check reading time, keyboard navigation, offline use, and playback around the key turn. Compare a scoped revision with its prior version and adjacent pages. Test native playback separately when delivering PowerPoint. Follow the [review guide](references/review-gates.md) and the [knowledge library](references/expert-knowledge.md).
+- **Improve the method when warranted.** Repair the work first. For repeated defects, follow [system evolution](references/evolution.md) with an isolated baseline, a controlled change, and regression evidence. Save reusable project preferences with the user's explicit consent.
+
+When the user supplies exact wording for one title or label in an approved shared-scene HTML deck, use the [scoped text shortcut](references/scoped-text-revision.md). Start from the last approved effective storyboard, check the original text, and keep the layout and transition unchanged. Review the replacement for fit before delivery.
+
+For an explicit title-only delay on an approved HTML transition, use the [scoped timing shortcut](references/scoped-title-timing.md) from the saved effective storyboard. A zero wait starts the existing title fade immediately after travel; it does not remove the fade. Do not reopen the approved effect choice. If the request changes the effect or layout, return to design review. For a single edit, focus review on the affected page or turn and its neighbors. Use [art direction](references/art-direction.md), [aesthetic calibration](references/aesthetic-profile.md), [research and reuse](references/research-and-reuse.md), [design cases](references/design-cases.md), and the [Windows build guide](references/windows-build.md) as applicable.

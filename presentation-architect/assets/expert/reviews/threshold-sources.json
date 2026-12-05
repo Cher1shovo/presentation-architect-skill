@@ -1,0 +1,37 @@
+{
+  "review": "threshold-motion", "from": "holding", "to": "allowed", "status": "searched",
+  "checkedOn": "2026-11-18",
+  "intent": "把网页参考重新用于固定门槛上的仓储核验状态揭晓。",
+  "queries": {
+    "visual": ["Knight Lab Juxtapose JS image comparison interactive demo", "Codrops Unreveal Effects circular clip path live demo"],
+    "code": ["NUKnightLab juxtapose JXSlider repository LICENSE", "codrops UnrevealEffects source index2 clipPath GitHub LICENSE"]
+  },
+  "sources": [
+    {
+      "id": "juxtapose", "name": "Knight Lab JuxtaposeJS",
+      "demo": "https://juxtapose.knightlab.com/", "demoStatus": "played",
+      "code": "https://github.com/NUKnightLab/juxtapose/blob/8bb72a9f15d2eeea21bb8c06f0e576a58bbf5747/build/js/juxtapose.js",
+      "revision": "8bb72a9f15d2eeea21bb8c06f0e576a58bbf5747", "license": "MPL-2.0",
+      "licenseUrl": "https://github.com/NUKnightLab/juxtapose/blob/8bb72a9f15d2eeea21bb8c06f0e576a58bbf5747/LICENSE",
+      "dependencies": "Standalone browser JavaScript and CSS.", "use": "idea",
+      "observation": "用路口和冷库的原始生成底图实测拖动手柄，验证前后状态可以保留共同屏幕坐标。"
+    },
+    {
+      "id": "unreveal", "name": "Codrops Unreveal Effects · Demo 2",
+      "demo": "https://tympanus.net/Development/UnrevealEffects/index2.html", "demoStatus": "opened",
+      "code": "https://github.com/codrops/UnrevealEffects/blob/3459952fc60fc3c4d9fb3f6dbf9e19097659bfa8/src/js/index2.js",
+      "revision": "3459952fc60fc3c4d9fb3f6dbf9e19097659bfa8", "license": "MIT",
+      "licenseUrl": "https://github.com/codrops/UnrevealEffects/blob/3459952fc60fc3c4d9fb3f6dbf9e19097659bfa8/LICENSE",
+      "dependencies": "GSAP and imagesLoaded; original build uses Parcel.", "use": "idea",
+      "observation": "上游时间轴用圆形边界展开预览；本案把开始位置固定在门槛。"
+    }
+  ],
+  "candidates": [
+    {"id": "A", "effect": "tracking", "sources": ["juxtapose"],
+      "adaptation": "保持背景位置，原生形状表示货物从门外到线内，网页同时比较移位。",
+      "native": "背景和同名货物用对象 Morph，标题独立淡入。"},
+    {"id": "B", "effect": "aperture", "sources": ["unreveal", "juxtapose"],
+      "adaptation": "从门槛标记由橙变绿开始揭晓，再看到货物位置改变。",
+      "native": "用原生 Fade 和延后标题保留阅读顺序，圆形开口由网页表达。"}
+  ]
+}

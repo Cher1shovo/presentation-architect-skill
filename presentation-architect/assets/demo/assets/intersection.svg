@@ -1,0 +1,53 @@
+<svg xmlns="http://www.w3.org/2000/svg" width="1280" height="760" viewBox="0 0 1280 760">
+  <defs>
+    <pattern id="grid" width="30" height="30" patternUnits="userSpaceOnUse">
+      <path d="M30 0H0V30" fill="none" stroke="#9bbbbf" stroke-opacity=".11"/>
+    </pattern>
+    <pattern id="roof" width="17" height="17" patternUnits="userSpaceOnUse">
+      <path d="M0 0L17 17M-8 8L8 24M8-8L24 8" stroke="#78979e" stroke-opacity=".15" stroke-width="2"/>
+    </pattern>
+    <linearGradient id="base" x2="1" y2="1">
+      <stop stop-color="#17343f"/><stop offset="1" stop-color="#102530"/>
+    </linearGradient>
+    <radialGradient id="glow">
+      <stop stop-color="#8ae6d0" stop-opacity=".17"/><stop offset="1" stop-color="#8ae6d0" stop-opacity="0"/>
+    </radialGradient>
+    <g id="crossing" fill="#a0bfc2" fill-opacity=".64">
+      <path d="M0 0h10v30H0ZM21 0h10v30H21ZM42 0h10v30H42ZM63 0h10v30H63ZM84 0h10v30H84ZM105 0h10v30H105ZM126 0h10v30H126ZM147 0h10v30H147ZM168 0h10v30H168Z"/>
+    </g>
+    <g id="tree">
+      <circle r="20" fill="#274e51" stroke="#608482" stroke-opacity=".55" stroke-width="2"/>
+      <circle cx="-4" cy="-4" r="11" fill="#3c6764"/><circle cx="6" cy="6" r="5" fill="#72948a" opacity=".28"/>
+    </g>
+  </defs>
+  <rect width="1280" height="760" fill="url(#base)"/>
+  <rect width="1280" height="760" fill="url(#grid)"/>
+  <g fill="#1e3c47" stroke="#587782" stroke-width="2">
+    <path d="M42 47H427V222H42Z"/><path d="M85 551H469V706H85Z"/>
+    <path d="M849 54H1164V227H849Z"/><path d="M860 556H1200V724H860Z"/>
+  </g>
+  <g fill="url(#roof)">
+    <path d="M42 47H427V222H42Z"/><path d="M85 551H469V706H85Z"/>
+    <path d="M849 54H1164V227H849Z"/><path d="M860 556H1200V724H860Z"/>
+  </g>
+  <g fill="none" stroke="#75959b" stroke-opacity=".4" stroke-width="1.5">
+    <path d="M62 67H406V200H62Z M105 572H447V685H105Z M870 74H1145V206H870Z M881 577H1180V704H881Z"/>
+    <path d="M245 66V200 M300 572V684 M1010 74V206 M1054 577V703"/>
+  </g>
+  <g>
+    <use href="#tree" x="477" y="72"/><use href="#tree" x="477" y="138"/><use href="#tree" x="477" y="200"/>
+    <use href="#tree" x="803" y="74"/><use href="#tree" x="811" y="138"/><use href="#tree" x="812" y="206"/>
+    <use href="#tree" x="519" y="556"/><use href="#tree" x="511" y="624"/><use href="#tree" x="515" y="697"/>
+    <use href="#tree" x="810" y="562"/><use href="#tree" x="810" y="630"/><use href="#tree" x="810" y="694"/>
+  </g>
+  <path d="M0 254H516Q549 254 549 221V0H773V221Q773 254 806 254H1280V503H806Q773 503 773 536V760H549V536Q549 503 516 503H0Z" fill="#314e59"/>
+  <path d="M0 270H517Q565 270 565 221V0H758V221Q758 270 805 270H1280V487H805Q758 487 758 535V760H565V535Q565 487 517 487H0Z" fill="#182c38" stroke="#6f9095" stroke-width="2"/>
+  <path d="M0 380H508M811 380H1280M660 0V214M660 541V760" fill="none" stroke="#a6bac0" stroke-dasharray="24 21" stroke-opacity=".58" stroke-width="3"/>
+  <use href="#crossing" x="572" y="231"/><use href="#crossing" x="572" y="495"/>
+  <use href="#crossing" transform="translate(524 289) rotate(90)"/><use href="#crossing" transform="translate(829 289) rotate(90)"/>
+  <ellipse cx="658" cy="379" rx="340" ry="340" fill="url(#glow)"/>
+  <g fill="none" stroke="#8caaa9" opacity=".55">
+    <path d="M31 32h50M31 32v50M1249 32h-50M1249 32v50M31 728h50M31 728v-50M1249 728h-50M1249 728v-50"/>
+    <path d="M1223 138V84l-9 13m9-13l9 13"/>
+  </g>
+</svg>

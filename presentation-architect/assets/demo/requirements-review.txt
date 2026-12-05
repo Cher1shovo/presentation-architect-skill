@@ -1,0 +1,3 @@
+# Optional review tools. The default PowerPoint build does not require these.
+Pillow==13.0.0
+pypdf==6.21.4

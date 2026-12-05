@@ -1,0 +1,17 @@
+<svg xmlns="http://www.w3.org/2000/svg" width="850" height="650" viewBox="0 0 850 650">
+  <defs><pattern id="grid" width="30" height="30" patternUnits="userSpaceOnUse"><path d="M0 30V0H30" fill="none" stroke="#837c6c" stroke-opacity=".16"/></pattern></defs>
+  <path fill="#e6dfd0" d="M0 0h850v650H0z"/><path fill="url(#grid)" d="M0 0h850v650H0z"/>
+  <path d="M0 240h440V0h164v240h246v162H604v248H440V402H0z" fill="#c9c9bd"/>
+  <path d="M0 320h430m192 0h228M521 0v232m0 176v242" stroke="#858a80" stroke-width="2" stroke-dasharray="16 13"/>
+  <path d="M456 212h14v19h-14zm25 0h14v19h-14zm25 0h14v19h-14zm25 0h14v19h-14zm25 0h14v19h-14zm25 0h14v19h-14z" fill="#f8f3e6"/>
+  <path d="M203 283 514 149 514 311Z" fill="#bd5737" opacity=".21"/>
+  <path d="M208 283 515 205" stroke="#9b3822" stroke-width="3" stroke-dasharray="8 7"/>
+  <rect x="144" y="261" width="72" height="41" rx="10" fill="#35443e"/>
+  <rect x="187" y="267" width="16" height="29" rx="3" fill="#8eab95"/>
+  <rect x="353" y="219" width="113" height="60" rx="6" fill="#524a40"/>
+  <rect x="434" y="227" width="23" height="43" rx="4" fill="#ae9b84"/>
+  <circle cx="517" cy="203" r="21" fill="#f9f0df" stroke="#a53f25" stroke-width="3"/>
+  <circle cx="517" cy="203" r="6" fill="#a53f25"/>
+  <path d="M516 180V121H571M392 281v78h-60M178 308v121H98" fill="none" stroke="#595246" stroke-width="2"/>
+  <g font-family="Microsoft YaHei, sans-serif" font-size="20" font-weight="700" fill="#322e28"><text x="580" y="127">横穿者</text><text x="253" y="367">送货车</text><text x="38" y="455">来车</text></g>
+</svg>

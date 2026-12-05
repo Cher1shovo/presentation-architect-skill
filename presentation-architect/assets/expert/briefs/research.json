@@ -1,0 +1,15 @@
+{
+  "title":"同一条回归线之外",
+  "brief":{"kind":"research","goal":"教会听众先图示检查再解释模型","audience":"应用统计课程及科研同学","setting":"短时课堂讲解","minutes":5,"constraints":"使用 Anscombe 原数据；散点图共用坐标尺度；区别观察与结论"},
+  "sources":{"r":{"title":"R datasets · Anscombe's Quartet；Anscombe 1973, DOI 10.1080/00031305.1973.10478966","url":"https://stat.ethz.ch/R-manual/R-devel/library/datasets/html/anscombe.html"}},
+  "decisions":[
+    {"question":"同一拟合摘要如何防止误读？","choice":"先展示近似一致的摘要，再用共用坐标的四幅散点图","why":"相同的尺度使曲率、孤立点和高杠杆点可直接比较","tradeoff":"一张叠图页数更少，但会遮住不同数据集的空间模式","confidence":"high","verification":"检查输入数据、每组 n、共用轴和四个可编辑散点图","issue":{"material":true,"alternatives":2}},
+    {"question":"解释标签是否应和图一起出现？","choice":"先让听众看图，单击后显示诊断提示","why":"给观众一次先观察再核对的机会","tradeoff":"直接放出答案适合阅读版；课堂更适合可控揭晓","confidence":"medium","verification":"实际放映确认点击前隐藏，单击后显示","issue":{"testable":true}}
+  ],
+  "pages":[
+    {"id":"paper","layout":"cover","role":"研究问题","title":"同一条\n回归线之外","takeaway":"相似的统计摘要可以来自不同形状的数据","rationale":"用克制的论文版式和散点纹理提示方法问题","tag":"METHODS NOTE  /  01","subtitle":"Anscombe 四重奏 · 一次图形诊断演示","sources":["r"]},
+    {"id":"stats","layout":"metrics","role":"提出反差","title":"数字几乎一样","takeaway":"对每组做简单线性回归，常用摘要在所示精度上相近","rationale":"用三个大数字概括，而不展开长表","subtitle":"四组数据各有 11 个点，斜率与相关系数按两位小数显示。","metrics":[["11","每组样本数"],["0.50","斜率（约）"],["0.82","相关系数（约）"]],"sources":["r"]},
+    {"id":"shapes","layout":"scatter","role":"展示证据","title":"四组点，四种形状","takeaway":"共享坐标尺度后可识别曲率、孤立点和高杠杆点","rationale":"使用四个等尺度原生散点图，给课堂留出观察时间","reveal":"对照 II 的曲率、III 的孤立点、IV 的高杠杆点。","sources":["r"],"motion":{"kind":"click","reason":"让听众先观察再核对图形诊断","fallback":"static final state"}},
+    {"id":"method","layout":"summary","role":"转化为方法","title":"先观察，再解释","takeaway":"把图形检查放在解释线性拟合之前","rationale":"把观察方法转化为三个可执行动作","subtitle":"这些步骤针对示例教学；实际分析按数据和模型调整。","items":[["检查坐标与分布","用等尺度比较不同组，确认异常不是显示造成的。"],["识别形状和影响点","检查曲率、孤立点和异常的 x 位置。"],["复核拟合对诊断的敏感性","在恰当替代模型或敏感性分析下复核结论。"]],"sources":["r"]}
+  ]
+}

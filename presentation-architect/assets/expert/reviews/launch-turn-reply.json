@@ -1,0 +1,10 @@
+{
+  "mode": "custom",
+  "option": "A",
+  "changes": {
+    "durationMs": 1550,
+    "titleDelayMs": 240,
+    "titleFadeMs": 220
+  },
+  "why": "维持行人的位置连续性。推进结束后留 240 毫秒空拍，再淡入标题，给观众先看清全景的时间。"
+}

@@ -1,0 +1,1204 @@
+{
+  "title": "视野之外 · AI–V2X 路口补盲示意",
+  "brief": {
+    "kind": "launch",
+    "goal": "用一个路口说明路侧视野如何补上车端视线盲区",
+    "audience": "发布会观众及交通技术评审",
+    "setting": "现场宽屏放映",
+    "minutes": 4,
+    "constraints": "几何关系为概念示意，PPTX 保持原生可编辑。"
+  },
+  "sources": {
+    "dot": {
+      "title": "U.S. Department of Transportation · V2X Applications for Safety",
+      "url": "https://www.its.dot.gov/research-areas/V2X-Deployment/overview/v2x-applications/safety/"
+    },
+    "concept": {
+      "title": "路口遮挡几何与底图",
+      "origin": "Synthetic intersection diagram prepared for this edition; not road-test data."
+    }
+  },
+  "decisions": [
+    {
+      "question": "视觉贯穿全稿的元素是什么？",
+      "choice": "在封面、关键页和试点页使用视线边界",
+      "why": "线在画面里的起点、终点和断开处都指向观察位置",
+      "tradeoff": "平面示意压缩了透视信息，便于沿两条视线比较",
+      "verification": "对照车端和路侧的起点与行人；检查落地标题可读",
+      "confidence": "high"
+    }
+  ],
+  "media": {
+    "road": {
+      "path": "../media/field-of-view.png",
+      "alt": "生成的空路口俯视底图，斑马线在右侧"
+    }
+  },
+  "pages": [
+    {
+      "id": "cover",
+      "layout": "scene",
+      "role": "封面",
+      "title": "视野之外",
+      "takeaway": "观察位置决定能看见哪一段路。",
+      "rationale": "在同一张路口底图上用一条断续视线引出盲区。",
+      "speaker": "先用画面设问。这张俯视图里，视线在哪儿被截断？\n\n停一拍，让观众从实线找向断线。切到同一路口的示意，再指明观察位置。",
+      "sources": [
+        "dot",
+        "concept"
+      ],
+      "scene": {
+        "palette": "ink",
+        "title": {
+          "box": [
+            84,
+            246,
+            655,
+            160
+          ],
+          "size": 117
+        },
+        "image": {
+          "asset": "road",
+          "frame": [
+            0,
+            0,
+            1600,
+            900
+          ],
+          "placement": [
+            0,
+            -0.23923444976077235,
+            1600,
+            900.4784688995215
+          ]
+        },
+        "labels": [
+          {
+            "id": "subject",
+            "role": "series",
+            "text": "AI–V2X  ·  路口补盲示意",
+            "box": [
+              90,
+              91,
+              700,
+              45
+            ],
+            "size": 23,
+            "color": "D7F88C"
+          },
+          {
+            "id": "sub",
+            "role": "body",
+            "text": "当车端视线被挡住，\n路侧视野能补上哪一块？",
+            "box": [
+              92,
+              490,
+              680,
+              112
+            ],
+            "size": 34,
+            "color": "F7F3E8"
+          },
+          {
+            "id": "source-note",
+            "role": "foot",
+            "text": "合成路口底图 · 概念演示",
+            "box": [
+              92,
+              790,
+              500,
+              34
+            ],
+            "size": 20,
+            "color": "C2D0CF"
+          }
+        ],
+        "marks": [
+          {
+            "id": "cover-shade",
+            "kind": "rect",
+            "box": [
+              0,
+              0,
+              1600,
+              900
+            ],
+            "fill": "111A22",
+            "alpha": 0.28
+          },
+          {
+            "id": "cover-view",
+            "kind": "line",
+            "from": [
+              871,
+              421
+            ],
+            "to": [
+              1045,
+              421
+            ],
+            "color": "F8AD82",
+            "width": 4,
+            "alpha": 1
+          },
+          {
+            "id": "cover-occluded",
+            "kind": "line",
+            "from": [
+              1045,
+              421
+            ],
+            "to": [
+              1160,
+              421
+            ],
+            "color": "F8AD82",
+            "width": 3,
+            "alpha": 0.8,
+            "dash": true
+          },
+          {
+            "id": "cover-spot",
+            "kind": "ellipse",
+            "box": [
+              1148,
+              409,
+              24,
+              24
+            ],
+            "color": "F8AD82",
+            "alpha": 0.88,
+            "width": 3
+          }
+        ]
+      }
+    },
+    {
+      "id": "positions",
+      "layout": "scene",
+      "role": "交代观察位置",
+      "title": "同一路口的\n两个观察位置",
+      "takeaway": "同一场景可由车端与路侧两个位置观察。",
+      "rationale": "俯视图固定交通参与者的位置，下一页再画具体视线。",
+      "speaker": "画面右侧是同一个路口。先指出车辆、送货车、行人与路侧设备的位置。\n\n交代完位置即可切到车端视野，把注意力放到视线被截断的地方。",
+      "sources": [
+        "dot",
+        "concept"
+      ],
+      "scene": {
+        "image": {
+          "asset": "road",
+          "frame": [
+            621,
+            175,
+            901,
+            507
+          ],
+          "placement": [
+            618.297,
+            173.43778528708137,
+            906.406,
+            510.12442942583726
+          ]
+        },
+        "marks": [
+          {
+            "id": "map-tone",
+            "kind": "rect",
+            "box": [
+              621,
+              175,
+              901,
+              507
+            ],
+            "fill": "111A22",
+            "alpha": 0.15
+          },
+          {
+            "id": "vehicle",
+            "kind": "rect",
+            "box": [
+              775.558441,
+              466.50426999222486,
+              111.48793799999999,
+              36.21883448923444
+            ],
+            "fill": "B3C9CC",
+            "color": "E0ECE1",
+            "alpha": 1,
+            "width": 1.5
+          },
+          {
+            "id": "vehicle-windscreen",
+            "kind": "rect",
+            "box": [
+              836.287643,
+              472.625763145335,
+              28.098585999999997,
+              23.975848183014353
+            ],
+            "fill": "364B58",
+            "alpha": 1,
+            "width": 1.5
+          },
+          {
+            "id": "van",
+            "kind": "rect",
+            "box": [
+              984.4850240000001,
+              412.4310804730861,
+              159.52745599999997,
+              61.725055960526305
+            ],
+            "fill": "997A6A",
+            "color": "F6C2A2",
+            "alpha": 1,
+            "width": 1.5
+          },
+          {
+            "id": "van-cab",
+            "kind": "rect",
+            "box": [
+              1090.534526,
+              419.5728224850479,
+              47.133112,
+              46.42132307775119
+            ],
+            "fill": "72574C",
+            "alpha": 1,
+            "width": 1.5
+          },
+          {
+            "id": "roadside-source",
+            "kind": "ellipse",
+            "box": [
+              1270.692598,
+              225.71346339473686,
+              24,
+              24
+            ],
+            "fill": "93A9AE",
+            "alpha": 0.62
+          },
+          {
+            "id": "person",
+            "kind": "ellipse",
+            "box": [
+              1256.564478,
+              388.36216094617225,
+              16,
+              16
+            ],
+            "fill": "F7F3E8",
+            "alpha": 1
+          }
+        ],
+        "labels": [
+          {
+            "id": "driver-legend",
+            "role": "signal",
+            "text": "车端",
+            "box": [
+              85,
+              475,
+              150,
+              45
+            ],
+            "size": 30,
+            "color": "9B4F31"
+          },
+          {
+            "id": "driver-detail",
+            "role": "body",
+            "text": "视线由车头通向斑马线。",
+            "box": [
+              86,
+              522,
+              525,
+              53
+            ],
+            "size": 27
+          },
+          {
+            "id": "roadside-legend",
+            "role": "signal",
+            "text": "路侧",
+            "box": [
+              85,
+              605,
+              140,
+              47
+            ],
+            "size": 30,
+            "color": "276456"
+          },
+          {
+            "id": "roadside-detail",
+            "role": "body",
+            "text": "设备在横向视野观察。",
+            "box": [
+              86,
+              651,
+              525,
+              53
+            ],
+            "size": 27
+          },
+          {
+            "id": "map-caption",
+            "role": "foot",
+            "text": "俯视示意 · 车辆、送货车、行人使用相同位置关系",
+            "box": [
+              622,
+              718,
+              922,
+              36
+            ],
+            "size": 21
+          },
+          {
+            "id": "car",
+            "role": "body",
+            "text": "车辆",
+            "box": [
+              806.15474,
+              515.6136872368421,
+              85,
+              35
+            ],
+            "size": 21,
+            "color": "F7F3E8"
+          },
+          {
+            "id": "van-label",
+            "role": "body",
+            "text": "送货车",
+            "box": [
+              1026.1797000000001,
+              515.2211530023924,
+              110,
+              35
+            ],
+            "size": 21,
+            "color": "F7F3E8"
+          },
+          {
+            "id": "camera",
+            "role": "body",
+            "text": "路侧设备",
+            "box": [
+              1179.692598,
+              192.71346339473686,
+              105,
+              34
+            ],
+            "size": 20,
+            "color": "C2D0CF"
+          },
+          {
+            "id": "person-label",
+            "role": "body",
+            "text": "行人",
+            "box": [
+              1306.564478,
+              388.36216094617225,
+              160,
+              36
+            ],
+            "size": 21,
+            "color": "F7F3E8"
+          }
+        ],
+        "anchor": {
+          "id": "pedestrian",
+          "at": [
+            0.713,
+            0.437
+          ],
+          "size": 60,
+          "color": "D7F88C",
+          "alpha": 1
+        },
+        "revealOrigin": [
+          0.80168287375,
+          0.26412607043859654
+        ],
+        "palette": "ivory",
+        "title": {
+          "box": [
+            80,
+            210,
+            539,
+            197
+          ],
+          "size": 73
+        }
+      }
+    },
+    {
+      "id": "driver",
+      "layout": "scene",
+      "role": "关键翻页起点",
+      "title": "车端视线\n被挡住",
+      "takeaway": "车辆视线在送货车处中断。",
+      "rationale": "用实线、虚线和同一行人锚点表达遮挡。",
+      "speaker": "先指向车辆，再沿橙线指到送货车。说完「驾驶员此时看不到行人」就按下一页。\n\n进入下一页时先停顿，等观众沿亮色视线找到行人。",
+      "sources": [
+        "dot",
+        "concept"
+      ],
+      "scene": {
+        "image": {
+          "asset": "road",
+          "frame": [
+            593,
+            175,
+            927,
+            521
+          ],
+          "placement": [
+            590.219,
+            173.07749940191388,
+            932.562,
+            524.8450011961722
+          ]
+        },
+        "marks": [
+          {
+            "id": "map-tone",
+            "kind": "rect",
+            "box": [
+              593,
+              175,
+              927,
+              521
+            ],
+            "fill": "111A22",
+            "alpha": 0.15
+          },
+          {
+            "id": "behind-van",
+            "kind": "rect",
+            "box": [
+              1089.13967,
+              344.7018147930622,
+              229.41025199999999,
+              125.96280028708134
+            ],
+            "fill": "0A1118",
+            "alpha": 0.58
+          },
+          {
+            "id": "occlusion-edge",
+            "kind": "line",
+            "from": [
+              1089.13967,
+              344.7018147930622
+            ],
+            "to": [
+              1318.5499220000002,
+              344.7018147930622
+            ],
+            "color": "F8AD82",
+            "width": 2,
+            "alpha": 0.85,
+            "dash": true
+          },
+          {
+            "id": "driver-ray",
+            "kind": "line",
+            "from": [
+              860.6619800000001,
+              493.23295013157895
+            ],
+            "to": [
+              977.2322300000001,
+              465.941010069378
+            ],
+            "color": "F8AD82",
+            "width": 5,
+            "alpha": 1
+          },
+          {
+            "id": "occluded-connection",
+            "kind": "line",
+            "from": [
+              977.2322300000001,
+              465.941010069378
+            ],
+            "to": [
+              1255.135706,
+              402.4347649246412
+            ],
+            "color": "F8AD82",
+            "width": 2,
+            "alpha": 0.56,
+            "dash": true
+          },
+          {
+            "id": "vehicle",
+            "kind": "rect",
+            "box": [
+              752.018507,
+              474.60095258911485,
+              114.70512599999999,
+              37.263995084928226
+            ],
+            "fill": "B3C9CC",
+            "color": "E0ECE1",
+            "alpha": 1,
+            "width": 1.5
+          },
+          {
+            "id": "vehicle-windscreen",
+            "kind": "rect",
+            "box": [
+              814.500161,
+              480.8990926034689,
+              28.909422,
+              24.667715056220096
+            ],
+            "fill": "364B58",
+            "alpha": 1,
+            "width": 1.5
+          },
+          {
+            "id": "van",
+            "kind": "rect",
+            "box": [
+              966.974048,
+              418.9673824623206,
+              164.130912,
+              63.50624514473684
+            ],
+            "fill": "997A6A",
+            "color": "F6C2A2",
+            "alpha": 1,
+            "width": 1.5
+          },
+          {
+            "id": "van-cab",
+            "kind": "rect",
+            "box": [
+              1076.083802,
+              426.315212479067,
+              48.493224,
+              47.76089510885167
+            ],
+            "fill": "72574C",
+            "alpha": 1,
+            "width": 1.5
+          },
+          {
+            "id": "roadside-source",
+            "kind": "ellipse",
+            "box": [
+              1261.7869460000002,
+              227.2079695526316,
+              24,
+              24
+            ],
+            "fill": "93A9AE",
+            "alpha": 0.62
+          },
+          {
+            "id": "person",
+            "kind": "ellipse",
+            "box": [
+              1247.135706,
+              394.4347649246412,
+              16,
+              16
+            ],
+            "fill": "F3C7B1",
+            "alpha": 0.49
+          }
+        ],
+        "labels": [
+          {
+            "id": "view",
+            "role": "series",
+            "text": "车端视角",
+            "box": [
+              87,
+              91,
+              480,
+              45
+            ],
+            "size": 23,
+            "color": "F8AD82"
+          },
+          {
+            "id": "explanation",
+            "role": "body",
+            "text": "驾驶员到行人的视线\n被送货车截断。",
+            "box": [
+              87,
+              501,
+              450,
+              110
+            ],
+            "size": 30,
+            "color": "F7F3E8"
+          },
+          {
+            "id": "map-caption",
+            "role": "foot",
+            "text": "实线至遮挡物  ·  虚线指向遮挡后的行人",
+            "box": [
+              593,
+              731,
+              880,
+              42
+            ],
+            "size": 22,
+            "color": "C2D0CF"
+          },
+          {
+            "id": "car",
+            "role": "body",
+            "text": "车辆",
+            "box": [
+              785.6619800000001,
+              524.232950131579,
+              85,
+              35
+            ],
+            "size": 21,
+            "color": "F7F3E8"
+          },
+          {
+            "id": "van-label",
+            "role": "body",
+            "text": "送货车",
+            "box": [
+              1009.8719000000001,
+              524.7236502033493,
+              110,
+              35
+            ],
+            "size": 21,
+            "color": "F7F3E8"
+          },
+          {
+            "id": "camera",
+            "role": "body",
+            "text": "路侧设备",
+            "box": [
+              1170.7869460000002,
+              194.2079695526316,
+              105,
+              34
+            ],
+            "size": 20,
+            "color": "C2D0CF"
+          },
+          {
+            "id": "person-label",
+            "role": "body",
+            "text": "行人所在位置",
+            "box": [
+              1297.135706,
+              394.4347649246412,
+              160,
+              36
+            ],
+            "size": 21,
+            "color": "F7F3E8"
+          }
+        ],
+        "anchor": {
+          "id": "pedestrian",
+          "at": [
+            0.713,
+            0.437
+          ],
+          "size": 44,
+          "color": "F8AD82",
+          "alpha": 0.7
+        },
+        "revealOrigin": [
+          0.7961168412500002,
+          0.2657866328362573
+        ],
+        "palette": "ink",
+        "title": {
+          "box": [
+            81,
+            229,
+            490,
+            250
+          ],
+          "size": 95
+        }
+      }
+    },
+    {
+      "id": "roadside",
+      "layout": "scene",
+      "role": "关键翻页落点",
+      "title": "路侧视野\n补上盲区",
+      "takeaway": "路侧设备从另一观察位置获得行人的视线。",
+      "rationale": "图与人保持同源，橙色遮挡关系切换成连续的路侧视线。",
+      "speaker": "光路连到环形标记后，再说「是同一个行人，观察位置变了」。随后指出，路侧设备可以把风险位置提供给车端。\n\n标题淡入后留至少两秒供阅读。确认观众跟上视线变化，再按键进入试点验证。",
+      "sources": [
+        "dot",
+        "concept"
+      ],
+      "scene": {
+        "image": {
+          "asset": "road",
+          "frame": [
+            575,
+            153,
+            945,
+            554
+          ],
+          "placement": [
+            538.0908182784272,
+            143.305,
+            1018.8183634431456,
+            573.39
+          ]
+        },
+        "marks": [
+          {
+            "id": "map-tone",
+            "kind": "rect",
+            "box": [
+              575,
+              153,
+              945,
+              554
+            ],
+            "fill": "111A22",
+            "alpha": 0.15
+          },
+          {
+            "id": "roadside-ray",
+            "kind": "line",
+            "from": [
+              1284.8846786822528,
+              215.55214
+            ],
+            "to": [
+              1264.50831141339,
+              393.87643
+            ],
+            "color": "D7F88C",
+            "width": 5,
+            "alpha": 1
+          },
+          {
+            "id": "visible-boundary-low",
+            "kind": "line",
+            "from": [
+              1284.8846786822528,
+              215.55214
+            ],
+            "to": [
+              1164.6641117959616,
+              444.90814
+            ],
+            "color": "D7F88C",
+            "width": 2,
+            "alpha": 0.45,
+            "dash": true
+          },
+          {
+            "id": "visible-boundary-high",
+            "kind": "line",
+            "from": [
+              1284.8846786822528,
+              215.55214
+            ],
+            "to": [
+              1378.6159681190222,
+              394.44982
+            ],
+            "color": "D7F88C",
+            "width": 2,
+            "alpha": 0.45,
+            "dash": true
+          },
+          {
+            "id": "vehicle",
+            "kind": "rect",
+            "box": [
+              714.8558043358129,
+              472.717555,
+              125.31465870350691,
+              40.71068999999999
+            ],
+            "fill": "B3C9CC",
+            "color": "E0ECE1",
+            "alpha": 1,
+            "width": 1.5
+          },
+          {
+            "id": "vehicle-windscreen",
+            "kind": "rect",
+            "box": [
+              783.1166346865036,
+              479.598235,
+              31.583369266737513,
+              26.94933
+            ],
+            "fill": "364B58",
+            "alpha": 1,
+            "width": 1.5
+          },
+          {
+            "id": "van",
+            "kind": "rect",
+            "box": [
+              949.693437109458,
+              411.938215,
+              179.3120319659936,
+              69.38019
+            ],
+            "fill": "997A6A",
+            "color": "F6C2A2",
+            "alpha": 1,
+            "width": 1.5
+          },
+          {
+            "id": "van-cab",
+            "kind": "rect",
+            "box": [
+              1068.895185632306,
+              419.96567500000003,
+              52.978554899043566,
+              52.17849
+            ],
+            "fill": "72574C",
+            "alpha": 1,
+            "width": 1.5
+          },
+          {
+            "id": "roadside-source",
+            "kind": "ellipse",
+            "box": [
+              1272.8846786822528,
+              203.55214,
+              24,
+              24
+            ],
+            "fill": "D7F88C",
+            "alpha": 1
+          },
+          {
+            "id": "person",
+            "kind": "ellipse",
+            "box": [
+              1256.50831141339,
+              385.87643,
+              16,
+              16
+            ],
+            "fill": "F7F3E8",
+            "alpha": 1
+          }
+        ],
+        "labels": [
+          {
+            "id": "view",
+            "role": "series",
+            "text": "路侧视角",
+            "box": [
+              87,
+              91,
+              480,
+              45
+            ],
+            "size": 23,
+            "color": "D7F88C"
+          },
+          {
+            "id": "explanation",
+            "role": "body",
+            "text": "路侧设备从另一个角度\n看到同一名行人。",
+            "box": [
+              87,
+              495,
+              455,
+              115
+            ],
+            "size": 30,
+            "color": "F7F3E8"
+          },
+          {
+            "id": "map-caption",
+            "role": "foot",
+            "text": "亮线从路侧设备指向行人  ·  环形标记跟随同一位置",
+            "box": [
+              575,
+              742,
+              930,
+              48
+            ],
+            "size": 21,
+            "color": "C2D0CF"
+          },
+          {
+            "id": "car",
+            "role": "body",
+            "text": "车辆",
+            "box": [
+              758.5481436769394,
+              524.0729,
+              85,
+              35
+            ],
+            "size": 21,
+            "color": "F7F3E8"
+          },
+          {
+            "id": "van-label",
+            "role": "body",
+            "text": "送货车",
+            "box": [
+              996.5590818278426,
+              527.4763,
+              110,
+              35
+            ],
+            "size": 21,
+            "color": "F7F3E8"
+          },
+          {
+            "id": "camera",
+            "role": "body",
+            "text": "路侧设备",
+            "box": [
+              1181.8846786822528,
+              170.55214,
+              105,
+              34
+            ],
+            "size": 20,
+            "color": "D7F88C"
+          },
+          {
+            "id": "person-label",
+            "role": "body",
+            "text": "行人",
+            "box": [
+              1306.50831141339,
+              385.87643,
+              160,
+              36
+            ],
+            "size": 21,
+            "color": "F7F3E8"
+          }
+        ],
+        "anchor": {
+          "id": "pedestrian",
+          "at": [
+            0.713,
+            0.437
+          ],
+          "size": 60,
+          "color": "D7F88C",
+          "alpha": 1
+        },
+        "revealOrigin": [
+          0.803052924176408,
+          0.23950237777777778
+        ],
+        "palette": "ink",
+        "title": {
+          "box": [
+            81,
+            229,
+            485,
+            218
+          ],
+          "size": 91
+        }
+      },
+      "motion": {
+        "kind": "morph",
+        "reason": "从车端到路侧，保持同一幅路口和行人锚点。",
+        "durationMs": 1550,
+        "titleDelayMs": 240,
+        "titleFadeMs": 220
+      }
+    },
+    {
+      "id": "verify",
+      "layout": "scene",
+      "role": "证据页",
+      "title": "试点验证",
+      "takeaway": "用同一条件比较仅车端感知与增加路侧信息的结果。",
+      "rationale": "把视觉中揭示的机制转成可观测的比较指标。",
+      "speaker": "回到同一路口，比较仅车端和增加路侧信息的两轮。分别记录预警提前量、漏报与误报，以及消息断链或过期时的车端反应。\n\n这一页列的是试点测量项。请让观众完整读完三行。",
+      "sources": [
+        "dot",
+        "concept"
+      ],
+      "scene": {
+        "palette": "ivory",
+        "title": {
+          "box": [
+            82,
+            210,
+            525,
+            122
+          ],
+          "size": 88
+        },
+        "labels": [
+          {
+            "id": "conditions",
+            "role": "body",
+            "text": "同一路口、同一判断条件",
+            "box": [
+              88,
+              393,
+              500,
+              67
+            ],
+            "size": 28
+          },
+          {
+            "id": "note",
+            "role": "foot",
+            "text": "概念场景 · 试点测量项",
+            "box": [
+              87,
+              789,
+              470,
+              43
+            ],
+            "size": 21
+          },
+          {
+            "id": "measure-1",
+            "role": "signal",
+            "text": "预警提前量",
+            "box": [
+              663,
+              215,
+              735,
+              63
+            ],
+            "size": 44,
+            "color": "23594B"
+          },
+          {
+            "id": "method-1",
+            "role": "body",
+            "text": "记录告警后还剩多少反应时间",
+            "box": [
+              666,
+              282,
+              779,
+              65
+            ],
+            "size": 30
+          },
+          {
+            "id": "measure-2",
+            "role": "signal",
+            "text": "漏报和误报",
+            "box": [
+              663,
+              392,
+              735,
+              63
+            ],
+            "size": 44,
+            "color": "23594B"
+          },
+          {
+            "id": "method-2",
+            "role": "body",
+            "text": "纳入有行人与无行人的重复场景",
+            "box": [
+              666,
+              459,
+              779,
+              65
+            ],
+            "size": 30
+          },
+          {
+            "id": "measure-3",
+            "role": "signal",
+            "text": "断链和过期",
+            "box": [
+              663,
+              569,
+              735,
+              63
+            ],
+            "size": 44,
+            "color": "23594B"
+          },
+          {
+            "id": "method-3",
+            "role": "body",
+            "text": "观察车端何时停止使用旧消息",
+            "box": [
+              666,
+              636,
+              779,
+              65
+            ],
+            "size": 30
+          }
+        ],
+        "marks": [
+          {
+            "id": "measurement-edge",
+            "kind": "line",
+            "from": [
+              602,
+              196
+            ],
+            "to": [
+              602,
+              737
+            ],
+            "color": "94AAA7",
+            "width": 2,
+            "alpha": 1
+          },
+          {
+            "id": "measurement-line-1",
+            "kind": "line",
+            "from": [
+              662,
+              353
+            ],
+            "to": [
+              1513,
+              353
+            ],
+            "color": "A7B4B0",
+            "width": 2,
+            "alpha": 0.8
+          },
+          {
+            "id": "measurement-line-2",
+            "kind": "line",
+            "from": [
+              662,
+              530
+            ],
+            "to": [
+              1513,
+              530
+            ],
+            "color": "A7B4B0",
+            "width": 2,
+            "alpha": 0.8
+          }
+        ]
+      }
+    }
+  ]
+}

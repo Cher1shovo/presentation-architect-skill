@@ -1,0 +1,11 @@
+{
+  "title":"光的折面",
+  "series":"FORM / 02",
+  "slides":[
+    {"id":"plate","theme":"lilac","media":"media/optics.svg","alt":"紫色玻璃薄片相交的抽象图形","shot":{"frame":[660,143,860,597],"image":[660,143,896,597],"shade":0},"text":[["series","FORM     /     MATERIAL STUDY",90,77,600,19],["title","光的\n折面",85,224,520,122],["body","一项虚构展览的视觉试验",92,596,535,29]]},
+    {"id":"spectrum","theme":"indigo","media":"media/optics.svg","alt":"折面图形放大后的紫色光谱","shot":{"frame":[0,0,1600,900],"image":[0,-79,1600,1067],"shade":0.76},"text":[["series","FORM     /     EXHIBITION VIEW",90,77,730,19],["title","显影。",81,434,765,147],["body","让光在暗处显出形状。",94,685,640,32]]}
+  ],
+  "sequence":[{"effect":"curtain","ms":850,"color":"#c6b8fa"}],
+  "compare":[0,1],
+  "curtainColor":"#c6b8fa"
+}

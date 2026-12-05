@@ -1,0 +1,66 @@
+{
+  "review": "launch-motion",
+  "from": "detect",
+  "to": "alert",
+  "status": "searched",
+  "checkedOn": "2026-11-18",
+  "intent": "从局部路侧感知切到全幅告警。新动作需要让行人更容易跟住，并把标题留到视线落定后。",
+  "queries": {
+    "visual": [
+      "Codrops page transition layered images clip-path live demo",
+      "Codrops Repeating Image Transition image copies path demo"
+    ],
+    "code": [
+      "codrops RepeatingImageTransition upstream js index MIT LICENSE",
+      "codrops LayersAnimation demo1 js index MIT LICENSE"
+    ]
+  },
+  "sources": [
+    {
+      "id": "repeating",
+      "name": "Codrops Repeating Image Transition",
+      "demo": "https://tympanus.net/Development/RepeatingImageTransition/",
+      "demoStatus": "played",
+      "code": "https://github.com/codrops/RepeatingImageTransition/blob/a7d59ac952d31ef7bb93ad74df749621da524484/js/index.js",
+      "revision": "a7d59ac952d31ef7bb93ad74df749621da524484",
+      "license": "MIT",
+      "licenseUrl": "https://github.com/codrops/RepeatingImageTransition/blob/a7d59ac952d31ef7bb93ad74df749621da524484/LICENSE",
+      "dependencies": "GSAP and Lenis in the original; some variations use WebGL.",
+      "use": "idea",
+      "observation": "本地运行固定提交，点击第一张卡片并记录起点、中段和详情面板。多张副本按时间差沿路径移动，可以表达运动方向，但会增加被跟踪对象的数量。"
+    },
+    {
+      "id": "layers",
+      "name": "Codrops Image Layer Animations with Clip-Path",
+      "demo": "https://tympanus.net/Development/LayersAnimation/index.html",
+      "demoStatus": "played",
+      "code": "https://github.com/codrops/LayersAnimation/blob/fec671735be6aa68949a5fabcda1967658afc717/js/demo1/index.js",
+      "revision": "fec671735be6aa68949a5fabcda1967658afc717",
+      "license": "MIT",
+      "licenseUrl": "https://github.com/codrops/LayersAnimation/blob/fec671735be6aa68949a5fabcda1967658afc717/LICENSE",
+      "dependencies": "GSAP timeline and imagesLoaded in the original.",
+      "use": "idea",
+      "observation": "本地运行固定提交，点击 Demo 1 的画面并比较前中后三帧。图层错峰打开，在同一屏上形成清楚的揭示次序。"
+    }
+  ],
+  "candidates": [
+    {
+      "id": "A",
+      "effect": "tracking",
+      "sources": [
+        "repeating"
+      ],
+      "adaptation": "保留一张真实移动的街景。用两组逐渐消退的细角标预示画框的扩张方向，围住同一行人，最后淡入标题。",
+      "native": "用可编辑图片和同名行人标记做 Morph，搭配独立标题入场。网页的轮廓残影需另行原生实现和验证。"
+    },
+    {
+      "id": "B",
+      "effect": "lanes",
+      "sources": [
+        "layers"
+      ],
+      "adaptation": "把落地画面裁成三条带。中带先从行人一侧打开，再依次展开上方和下方，标题在画面铺开后出现。",
+      "native": "预设使用原生 Fade 保留先画面后标题的节奏。三条带的揭幕需单独做可编辑遮罩并实播。"
+    }
+  ]
+}

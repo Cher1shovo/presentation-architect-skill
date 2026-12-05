@@ -1,0 +1,29 @@
+{
+  "id": "business-impact",
+  "confirmation": "required",
+  "target": {
+    "kind": "page",
+    "page": "revenue"
+  },
+  "question": "更有冲击力时，想让观众先看到 275.2 的收入规模，还是先读标题中的 8.2% 同比增幅？",
+  "verification": "检查第 2 页进场后的数字层级，核对柱图仍从零起、比较口径和数据值保持一致。",
+  "recommended": "A",
+  "options": [
+    {
+      "id": "A",
+      "label": "放大核心数字",
+      "why": "稍强化收入规模，保留并列柱形和零基线，适合经营评审快速扫读。",
+      "changes": {
+        "emphasis": "number"
+      }
+    },
+    {
+      "id": "B",
+      "label": "强化增长标题",
+      "why": "突出增长结论，适合听众已熟悉金额规模的复盘。",
+      "changes": {
+        "emphasis": "headline"
+      }
+    }
+  ]
+}

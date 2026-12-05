@@ -1,0 +1,76 @@
+{
+  "title": "盲区消失之前",
+  "series": "AI–V2X / ROAD STUDY",
+  "slides": [
+    {
+      "id": "opener", "theme": "dark", "media": "media/intersection.jpg",
+      "alt": "雨夜路口的俯视概念插画",
+      "shot": {"frame":[833,0,767,900],"image":[803,-175,831,1247],"shade":0},
+      "text": [
+        ["series","AI–V2X     /     路口观察",92,76,650,20],
+        ["title","盲区\n消失之前",86,237,730,115],
+        ["body","车路协同的第一瞬间",94,590,600,30],
+        ["foot","遮挡路口概念演示",94,788,560,18]
+      ]
+    },
+    {
+      "id": "occlusion","theme": "paper","media":"media/blind-zone.svg",
+      "alt":"遮挡示意：送货车截断来车通往横穿者的视线",
+      "shot":{"frame":[707,123,805,615],"image":[707,123,805,615],"shade":0},
+      "text":[
+        ["series","01     /     遮挡",92,78,610,20],
+        ["title","眼睛被挡住\n的那一秒",86,245,635,78],
+        ["body","送货车遮住驾驶员的视线。\n横穿者已到路口。",94,490,545,31],
+        ["foot","AI–V2X   /   场景示意",94,798,570,18]
+      ]
+    },
+    {
+      "id":"detect","theme":"dark","media":"media/intersection.jpg",
+      "alt":"路口俯视图，标记位于右侧斑马线上",
+      "shot":{"frame":[773,143,727,627],"image":[773,-94,727,1090.5],"shade":0},
+      "marker":[0.776,0.406],
+      "text":[
+        ["series","02     /     路侧感知",92,78,640,20],
+        ["title","路口\n先看见。",86,255,640,110],
+        ["body","路侧设备从另一个角度发现横穿者，\n将风险位置传给接近的车辆。",94,574,625,26],
+        ["foot","AI–V2X   /   概念演示",94,798,570,18]
+      ]
+    },
+    {
+      "id":"arrival","planId":"alert","theme":"dark","media":"media/intersection.jpg",
+      "alt":"放大的雨夜路口，标记仍跟随右侧斑马线上的横穿者",
+      "shot":{"frame":[0,0,1600,900],"image":[0,-525,1600,2400],"shade":0.89},
+      "marker":[0.776,0.406],
+      "text":[
+        ["series","03     /     车端告警",92,78,710,20],
+        ["title","让风险\n先抵达。",86,391,900,112],
+        ["signal","前方可能有行人横穿，请减速。",96,722,780,34]
+      ]
+    },
+    {
+      "id":"pilot","theme":"paper",
+      "text":[
+        ["series","04     /     试点验证",92,78,630,20],
+        ["title","提前看见，\n值不值得信任？",86,212,1375,93],
+        ["rule","",92,544,1416,0],
+        ["column","提前量\n还能留多少反应时间？",92,588,425,32],
+        ["column","检出与误报\n该提醒的风险有没有漏掉？",577,588,440,32],
+        ["column","断链与过期\n消息失效时如何处理？",1054,588,430,32],
+        ["foot","AI–V2X   /   试点指标示意",94,798,570,18]
+      ]
+    }
+  ],
+  "sequence": [
+    {"effect":"fade","ms":330},
+    {"effect":"fade","ms":460},
+    {"effect":"push","ms":1150},
+    {"effect":"fade","ms":540}
+  ],
+  "draftSequence": [
+    {"effect":"curtain","ms":980},
+    {"effect":"curtain","ms":980},
+    {"effect":"push","ms":1150,"initial":true},
+    {"effect":"curtain","ms":980}
+  ],
+  "compare":[2,3]
+}

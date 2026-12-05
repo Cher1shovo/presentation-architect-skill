@@ -1,0 +1,46 @@
+<!doctype html>
+<html lang="zh-CN">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width, initial-scale=1">
+<title>Presentation Architect</title>
+<style><!-- STYLE --></style>
+</head>
+<body>
+  <main id="viewer">
+    <header class="bar">
+      <div class="identity"><span class="dot"></span><strong id="name"></strong><span class="separator"></span><span id="mode"></span></div>
+      <button id="full" type="button" aria-label="切换全屏">全屏</button>
+    </header>
+    <section id="screen" aria-label="演示画面" tabindex="-1">
+      <div id="stage" aria-hidden="true"></div>
+    </section>
+    <footer class="transport">
+      <div id="variants" class="variants" role="group" aria-label="转场方案">
+        <button id="variant-a" type="button" aria-pressed="true">A <span>镜头推进</span></button>
+        <button id="variant-b" type="button" aria-pressed="false">B <span>全屏揭幕</span></button>
+        <button id="baseline" type="button" aria-pressed="false">初稿</button>
+      </div>
+      <div id="gallery-effects" class="variants" role="group" aria-label="内置转场">
+        <button type="button" data-effect="aperture" aria-pressed="true">镜头光圈</button>
+        <button type="button" data-effect="prism" aria-pressed="false">折光幕墙</button>
+        <button type="button" data-effect="slit" aria-pressed="false">光缝显影</button>
+      </div>
+      <div id="scrubber" class="scrubber">
+        <label for="progress" class="sr">转场进度</label><input id="progress" type="range" min="0" max="1000" step="1" value="0">
+        <output id="time" for="progress">0%</output>
+      </div>
+      <div class="controls">
+        <button id="back" type="button" aria-label="上一页">←</button>
+        <button id="play" type="button">播放</button>
+        <button id="replay" type="button">重播</button>
+        <button id="next" type="button" aria-label="下一页">→</button>
+        <span id="count"></span>
+      </div>
+    </footer>
+    <p id="notice" class="sr" aria-live="polite"></p>
+  </main>
+<script type="application/json" id="data"><!-- DATA --></script>
+<script><!-- PLAYER --></script>
+</body>
+</html>

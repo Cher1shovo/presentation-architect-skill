@@ -1,0 +1,374 @@
+{
+  "title": "冷库门槛 · 交接状态示意",
+  "brief": {
+    "kind": "launch",
+    "goal": "让观众一眼看出核验使货物从等候转向通行",
+    "audience": "仓储流程培训演示",
+    "setting": "内部培训示意",
+    "minutes": 1,
+    "constraints": "流程示意，场景及参数为原创概念素材。"
+  },
+  "sources": {
+    "concept": {
+      "title": "仓储流程迁移样例",
+      "origin": "Synthetic access-gate diagram prepared for this edition."
+    }
+  },
+  "decisions": [
+    {
+      "question": "交接如何揭晓？",
+      "choice": "先从门槛展开，随后揭示货物过线",
+      "why": "观众要留意状态所在的位置",
+      "tradeoff": "先看门槛，货物完整位置稍后可见",
+      "verification": "两帧门槛锚点不漂移；支持另选追踪。",
+      "confidence": "high"
+    }
+  ],
+  "media": {
+    "gate": {
+      "path": "../media/cold-chain-gate.png",
+      "alt": "生成的冷库交接区俯视底图，中央是金属门槛"
+    }
+  },
+  "pages": [
+    {
+      "id": "holding",
+      "layout": "scene",
+      "role": "准备",
+      "title": "核验前\n在门外等候",
+      "takeaway": "核验前等待",
+      "rationale": "门槛位置贯穿两页，局部揭晓指向状态改变。",
+      "speaker": "在门槛位置停顿，然后说明这一页的交接状态。",
+      "sources": [
+        "concept"
+      ],
+      "scene": {
+        "palette": "ink",
+        "title": {
+          "box": [
+            80,
+            244,
+            525,
+            209
+          ],
+          "size": 82
+        },
+        "image": {
+          "asset": "gate",
+          "frame": [
+            620,
+            167,
+            900,
+            507
+          ],
+          "placement": [
+            619.5727948990436,
+            167,
+            900.8544102019129,
+            507
+          ]
+        },
+        "anchor": {
+          "id": "threshold",
+          "at": [
+            0.51,
+            0.49
+          ],
+          "size": 44,
+          "color": "F8AD82",
+          "alpha": 1
+        },
+        "revealOrigin": [
+          0.674380340063762,
+          0.4615888888888889
+        ],
+        "labels": [
+          {
+            "id": "view",
+            "role": "series",
+            "text": "冷库交接示意",
+            "box": [
+              84,
+              91,
+              505,
+              49
+            ],
+            "size": 23,
+            "color": "F8AD82"
+          },
+          {
+            "id": "status",
+            "role": "body",
+            "text": "货物停在交接线外，等待扫描。",
+            "box": [
+              84,
+              500,
+              470,
+              100
+            ],
+            "size": 30,
+            "color": "F7F3E8"
+          },
+          {
+            "id": "region-left",
+            "role": "body",
+            "text": "交接区",
+            "box": [
+              666,
+              216,
+              190,
+              40
+            ],
+            "size": 24,
+            "color": "F7F3E8"
+          },
+          {
+            "id": "region-right",
+            "role": "body",
+            "text": "冷区",
+            "box": [
+              1372,
+              216,
+              140,
+              40
+            ],
+            "size": 24,
+            "color": "102633"
+          },
+          {
+            "id": "caption",
+            "role": "foot",
+            "text": "门槛为两个交接状态的共同位置",
+            "box": [
+              621,
+              724,
+              890,
+              41
+            ],
+            "size": 22,
+            "color": "C2D0CF"
+          }
+        ],
+        "marks": [
+          {
+            "id": "parcel",
+            "kind": "rect",
+            "box": [
+              835,
+              382,
+              104,
+              78
+            ],
+            "fill": "DFC3A1",
+            "color": "FFE0A7",
+            "alpha": 1,
+            "width": 3
+          },
+          {
+            "id": "parcel-seam",
+            "kind": "line",
+            "from": [
+              887,
+              382
+            ],
+            "to": [
+              887,
+              460
+            ],
+            "color": "826645",
+            "width": 2,
+            "alpha": 1
+          },
+          {
+            "id": "stop",
+            "kind": "line",
+            "from": [
+              1079.0085441020192,
+              330
+            ],
+            "to": [
+              1079.0085441020192,
+              512
+            ],
+            "color": "F8AD82",
+            "width": 6,
+            "alpha": 1
+          }
+        ]
+      }
+    },
+    {
+      "id": "allowed",
+      "layout": "scene",
+      "role": "揭晓",
+      "title": "核验后\n通过门槛",
+      "takeaway": "核验后放行",
+      "rationale": "门槛位置贯穿两页，局部揭晓指向状态改变。",
+      "speaker": "在门槛位置停顿，然后说明这一页的交接状态。",
+      "sources": [
+        "concept"
+      ],
+      "scene": {
+        "palette": "ink",
+        "title": {
+          "box": [
+            80,
+            244,
+            525,
+            209
+          ],
+          "size": 82
+        },
+        "image": {
+          "asset": "gate",
+          "frame": [
+            620,
+            167,
+            900,
+            507
+          ],
+          "placement": [
+            619.5727948990436,
+            167,
+            900.8544102019129,
+            507
+          ]
+        },
+        "anchor": {
+          "id": "threshold",
+          "at": [
+            0.51,
+            0.49
+          ],
+          "size": 63,
+          "color": "D7F88C",
+          "alpha": 1
+        },
+        "revealOrigin": [
+          0.674380340063762,
+          0.4615888888888889
+        ],
+        "labels": [
+          {
+            "id": "view",
+            "role": "series",
+            "text": "冷库交接示意",
+            "box": [
+              84,
+              91,
+              505,
+              49
+            ],
+            "size": 23,
+            "color": "D7F88C"
+          },
+          {
+            "id": "status",
+            "role": "body",
+            "text": "扫描确认后，货物可进入冷区。",
+            "box": [
+              84,
+              500,
+              470,
+              100
+            ],
+            "size": 30,
+            "color": "F7F3E8"
+          },
+          {
+            "id": "region-left",
+            "role": "body",
+            "text": "交接区",
+            "box": [
+              666,
+              216,
+              190,
+              40
+            ],
+            "size": 24,
+            "color": "F7F3E8"
+          },
+          {
+            "id": "region-right",
+            "role": "body",
+            "text": "冷区",
+            "box": [
+              1372,
+              216,
+              140,
+              40
+            ],
+            "size": 24,
+            "color": "102633"
+          },
+          {
+            "id": "caption",
+            "role": "foot",
+            "text": "门槛为两个交接状态的共同位置",
+            "box": [
+              621,
+              724,
+              890,
+              41
+            ],
+            "size": 22,
+            "color": "C2D0CF"
+          }
+        ],
+        "marks": [
+          {
+            "id": "parcel",
+            "kind": "rect",
+            "box": [
+              1295,
+              382,
+              104,
+              78
+            ],
+            "fill": "E4E8D6",
+            "color": "437667",
+            "alpha": 1,
+            "width": 3
+          },
+          {
+            "id": "parcel-seam",
+            "kind": "line",
+            "from": [
+              1347,
+              382
+            ],
+            "to": [
+              1347,
+              460
+            ],
+            "color": "437667",
+            "width": 2,
+            "alpha": 1
+          },
+          {
+            "id": "entry",
+            "kind": "line",
+            "from": [
+              886,
+              421
+            ],
+            "to": [
+              1252,
+              421
+            ],
+            "color": "D7F88C",
+            "width": 5,
+            "alpha": 1
+          }
+        ]
+      },
+      "motion": {
+        "kind": "fade",
+        "reason": "门槛局部先出现状态，随后看到货物位置。",
+        "durationMs": 1200,
+        "titleDelayMs": 240,
+        "titleFadeMs": 220
+      }
+    }
+  ]
+}

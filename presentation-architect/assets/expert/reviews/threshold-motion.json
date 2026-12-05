@@ -1,0 +1,21 @@
+{
+  "id": "threshold-motion",
+  "motionResearch": true,
+  "confirmation": "required",
+  "target": {"kind": "transition", "from": "holding", "to": "allowed"},
+  "question": "货物通过门槛时，要跟随货物，还是先看清核验发生的位置？",
+  "verification": "确认打开的位置与画面中的门槛重合；观看两帧货物从门外到线内的变化。",
+  "recommended": "B",
+  "options": [
+    {
+      "id": "A", "label": "追踪货物", "webEffect": "tracking",
+      "why": "画面保持通透，货物模型从左移到右。快速观看时容易把状态改变读作平移。",
+      "changes": {"kind": "morph", "durationMs": 1200, "titleDelayMs": 240, "titleFadeMs": 220}
+    },
+    {
+      "id": "B", "label": "门槛局部揭晓", "webEffect": "aperture",
+      "why": "先看见门槛标记换色，随后看见货物越线，观众能把核验变化与位置对应起来。",
+      "changes": {"kind": "fade", "durationMs": 1200, "titleDelayMs": 240, "titleFadeMs": 220}
+    }
+  ]
+}
