@@ -6,7 +6,7 @@
 
 **Presentation Architect** 是一个面向技术汇报、研究分享和项目展示的 Codex Skill。它把构想、研究资料和数据转化成可独立放映的交互式 HTML 演示，并保存分镜与已确认的设计决定，让初稿之后的修改有据可依。
 
-[安装指南](#安装与使用) · [快速入门](QUICKSTART.md) · [MIT 许可证](LICENSE)
+[**下载 Skill 安装包（v2.3.7）**](https://github.com/Cher1shovo/presentation-architect-skill/releases/download/v2.3.7/presentation-architect-v2.3.7.zip) · [安装指南](#安装与使用) · [快速入门](QUICKSTART.md) · [MIT 许可证](LICENSE)
 
 ## ✨ 核心技术亮点
 
@@ -31,9 +31,11 @@
 
 ## 安装与使用
 
-1. 下载并解压仓库源码。
-2. 将内层整个 `presentation-architect/` 文件夹复制到项目的 `.agents/skills/` 下。保留 `SKILL.md`、`assets/` 和 `references/`。
-3. 在 Codex 中打开项目，指定使用 Presentation Architect，并提供受众、时长和源材料。
+1. [下载 Skill 安装包](https://github.com/Cher1shovo/presentation-architect-skill/releases/download/v2.3.7/presentation-architect-v2.3.7.zip)并解压，不用下载 GitHub 的「Source code」压缩包。
+2. 将整个 `presentation-architect/` 文件夹复制到项目的 `.agents/skills/` 下。保留 `SKILL.md`、`assets/` 和 `references/`。
+3. 确认 `.agents/skills/presentation-architect/SKILL.md` 存在，在 Codex 中打开项目并调用 `$presentation-architect`。随包的 HTML 构建工具使用 Node.js 24。
+
+**第一次可以这样试：** 在确认一份基于分镜的 HTML 演示后，输入：「用 `$presentation-architect`，只把指定页的标题从『旧标题』改为『新标题』，已确认的转场、时序和其他页面都保持原样。」
 
 查看[快速入门](QUICKSTART.md)了解离线构建和测试方法。公开版包含合成测试素材，不附课程课件或实验文件。详见[素材来源说明](ASSET-NOTES.md)。
 

@@ -6,7 +6,7 @@
 
 **Presentation Architect** is a Codex skill that turns ideas, research, and data into standalone, interactive HTML presentations. Built for technical briefings, academic talks, and project showcases, it keeps the storyboard and approved design decisions so you can refine the work after the first draft.
 
-[Installation](#installation-and-use) · [Quickstart](QUICKSTART.md) · [MIT License](LICENSE)
+[**Download the Skill ZIP (v2.3.7)**](https://github.com/Cher1shovo/presentation-architect-skill/releases/download/v2.3.7/presentation-architect-v2.3.7.zip) · [Installation](#installation-and-use) · [Quickstart](QUICKSTART.md) · [MIT License](LICENSE)
 
 ## ✨ Core Technical Highlights
 
@@ -31,9 +31,11 @@
 
 ## Installation and Use
 
-1. Download and extract the repository source.
-2. Copy the entire inner `presentation-architect/` folder into your project's `.agents/skills/` directory. Keep `SKILL.md`, `assets/`, and `references/` together.
-3. Open the project in Codex. Ask for Presentation Architect and supply your audience, time limit, and source materials.
+1. [Download the Skill ZIP](https://github.com/Cher1shovo/presentation-architect-skill/releases/download/v2.3.7/presentation-architect-v2.3.7.zip) and extract it. You do not need GitHub’s “Source code” archive.
+2. Copy the entire `presentation-architect/` folder into your project's `.agents/skills/` directory. Keep `SKILL.md`, `assets/`, and `references/` together.
+3. Check that `.agents/skills/presentation-architect/SKILL.md` exists, then open the project in Codex and invoke `$presentation-architect`. The bundled HTML build tools use Node.js 24.
+
+**First try:** After approving a storyboard-based HTML deck, ask: “Use `$presentation-architect` to change only the specified slide title from ‘[old title]’ to ‘[new title]’. Keep the approved transition, timing, and all other slides unchanged.”
 
 See the [quickstart](QUICKSTART.md) for an offline build and tests. The public edition includes synthetic fixtures, not course slides or experiment files. See [asset provenance](ASSET-NOTES.md).
 
